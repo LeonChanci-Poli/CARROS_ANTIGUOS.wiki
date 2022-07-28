@@ -1,5 +1,3 @@
-USUARIOS
-
 Inicio de sesión
 ![Users](https://user-images.githubusercontent.com/71914382/181572329-04600f62-a9b6-40fb-9692-8c0f00e71a55.jpg)
 
